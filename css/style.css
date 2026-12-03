@@ -69,7 +69,9 @@ a {
 
 /* Hero */
 .hero {
-  background-color: var(--green);
+  background:
+    linear-gradient(rgba(27, 94, 32, 0.84), rgba(27, 94, 32, 0.84)),
+    url("../assets/images/hero-bane.jpg") center / cover no-repeat;
   color: var(--white);
   padding: 3.5rem 0;
 }
@@ -127,4 +129,19 @@ a {
 
 .btn-secondary:hover {
   background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Kort præsentation */
+.intro {
+  padding: 3rem 0;
+}
+
+.intro h2 {
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  color: var(--green);
+  margin-bottom: 0.75rem;
+}
+
+.intro p {
+  max-width: 62ch;
 }
