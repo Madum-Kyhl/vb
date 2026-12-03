@@ -145,3 +145,112 @@ a {
 .intro p {
   max-width: 62ch;
 }
+
+/* Hold og trænere */
+.teams {
+  padding: 3rem 0;
+  background-color: var(--white);
+  border-top: 1px solid #e4e7eb;
+}
+
+.section-heading {
+  margin-bottom: 1.75rem;
+}
+
+.section-heading h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: var(--green);
+  margin-bottom: 0.4rem;
+}
+
+.section-heading p {
+  max-width: 58ch;
+  color: #4b5563;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1.25rem;
+}
+
+.team-card {
+  background-color: var(--bg);
+  border: 1px solid #dde2e7;
+  border-top: 4px solid var(--green);
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.team-card h3 {
+  font-size: 1.15rem;
+  color: var(--green);
+}
+
+.team-meta {
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.training-time {
+  font-size: 0.9rem;
+  background-color: var(--white);
+  border-left: 3px solid var(--green);
+  padding: 0.45rem 0.65rem;
+  border-radius: 4px;
+  color: var(--text);
+}
+
+.coaches {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.coach {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.coach-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--green);
+  color: var(--white);
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.coach-role {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #4b5563;
+  font-weight: 600;
+}
+
+.coach-name {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.coach-contact {
+  font-size: 0.9rem;
+  color: #4b5563;
+  word-break: break-word;
+}
+
+.coach-contact a {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
